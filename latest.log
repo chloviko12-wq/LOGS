@@ -1,0 +1,820 @@
+[01:05:17] [main/INFO]: ModLauncher running: args [--username, Myhamorich228, --version, north, --gameDir, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north, --assetsDir, C:\Users\Alexey\AppData\Roaming\.minecraft\assets, --assetIndex, 17, --uuid, 2624a2e5c88348a89bb740f14ada94e2, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, null, --xuid, null, --userType, mojang, --versionType, modified, --width, 925, --height, 530, --fml.neoForgeVersion, 21.1.268, --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoFormVersion, 20240808.144430, --launchTarget, forgeclient]
+[01:05:17] [main/INFO]: JVM identified as Microsoft OpenJDK 64-Bit Server VM 21.0.7+6-LTS
+[01:05:17] [main/INFO]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.7 by Microsoft; OS Windows 10 arch amd64 version 10.0
+[01:05:17] [main/INFO]: Loading ImmediateWindowProvider fmlearlywindow
+[01:05:18] [main/INFO]: Trying GL version 4.6
+[01:05:18] [main/INFO]: Requested GL version 4.6 got version 4.6
+[01:05:18] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/Alexey/AppData/Roaming/.minecraft/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar%23121!/ Service=ModLauncher Env=CLIENT
+[01:05:18] [pool-2-thread-1/INFO]: GL info: NVIDIA GeForce RTX 4060 Ti/PCIe/SSE2 GL version 4.6.0 NVIDIA 610.88, NVIDIA Corporation
+[01:05:18] [main/INFO]: Found mod file "client-1.21.1-20240808.144430-srg.jar" [locator: production client provider +net.neoforged:neoforge:21.1.268:client]
+[01:05:18] [main/INFO]: Found mod file "neoforge-21.1.268-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[C:\Users\Alexey\AppData\Roaming\.minecraft\libraries\net\neoforged\neoforge\21.1.268\neoforge-21.1.268-universal.jar]], reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "aeronauticscompat-1.1.3.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "aeroworks-1.5.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "appleskin-neoforge-mc1.21-3.0.9.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "BetterF3-11.0.3-NeoForge-1.21.1 (1).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "cbc_at_Neoforge_1.21.1_0.1.4c.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "CBCmoreshells-1.5.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "cloth-config-15.0.166-neoforge.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "cmparallelpipes-neoforge-2.0.2.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "copycats-3.0.11-mc.1.21.1-neoforge (1).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "create-1.21.1-6.0.10 (5).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "create-aeronautics-bundled-1.21.1-1.3.3.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "create-aeronautics-lift-patch-1.1.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "create-circuit-board-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "create-stockmarket-1.1.1+mc1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "create_aeronautics_transmission_linkage-0.2.9.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "create_connected-1.3.4-mc1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "create_copper_and_zinc-2.0.0-neoforge-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "create_power_loader-2.0.5-mc1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "create_radar-5.1.3-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "create_sky_village-0.0.38 NeoForge 1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "create_tweaked_controllers-1.21.1-1.2.7.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "create_ultimate_factory-2.2.4-neoforge-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "createbigcannons-5.11.7+mc.1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "createdeco-2.1.3.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "createdeliveryrequired-1.0.2.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "createdieselgenerators-1.21.1-1.3.16.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "createliquidfuel-3.0.0-1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "createpropulsion-2.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "createredstonelinkgui-1.21.1-1.9.3.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge (1).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "entity_texture_features-7.2.10-1.21-neoforge.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "escalated-1.3.2+mc.1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "etched-5.1.0 (4) (1).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "interiors-1.21.1-neoforge-0.6.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "jei-1.21.1-neoforge-19.76.1.484.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "kubejs-neoforge-2101.7.2-build.381.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "ldlib2-neoforge-1.21.1-2.2.51-all.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found gamelibrary file "mezz_config-1.21.1-neoforge-0.7.5-standalone.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "pipesnphysics-3.4.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "ponderjs-neoforge-1.21.1-2.4.0 (1).jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "ragdollified-neoforge-1.21.1-1.2.2.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "ragdollifiedpc-neoforge-1.21.1-0.2.3-BETA.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "ragdollifiedreactions-neoforge-1.21.1-0.1.3-BETA.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "rhino-2101.2.7-build.85.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "sable-neoforge-1.21.1-2.0.6.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "tacz-neoforge-1.21.1-1.2.0-hotfix2.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "tfmg-1.21.1-1.3.3a-community.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "voicechat-neoforge-1.21.1-2.6.22.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "xaerominimap-neoforge-1.21.1-26.6.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "xaeroworldmap-neoforge-1.21.1-1.47.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:18] [main/INFO]: Found mod file "zarith-neoforge-1.21.1-0.4.0.jar" [locator: {mods folder locator at C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\mods}, reader: mod manifest]
+[01:05:19] [main/INFO]: Found 30 dependencies adding them to mods collection
+[01:05:19] [main/INFO]: Found gamelibrary file "mixinextras-neoforge-0.5.5.jar" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found library file "luaj-core-3.0.8-figura.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found library file "jlayer-1.0.3.jar" [parent: etched-5.1.0 (4) (1).jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found gamelibrary file "dev.ryanhcode.sable.sable-sable_rapier-1.21.1-2.0.6.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found library file "glsl-processor-0.2.3.jar" [parent: veil-neoforge-1.21.1-4.3.2.jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found mod file "ponder-neoforge-1.0.82+mc1.21.1.jar" [parent: create-1.21.1-6.0.10 (5).jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found library file "net.neoforged.neoforge-coremods-21.1.268.jar" [parent: neoforge-21.1.268-universal.jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found library file "mae-1.1.4.jar" [parent: simplebedrockmodel-2.6.4-neoforge-mc1.21.1.jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found library file "bcel-6.6.1.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found mod file "dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found library file "luaj-jse-3.0.8-figura.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found mod file "xaerolib-neoforge-1.21.1-1.7.3.jar" [parent: xaerominimap-neoforge-1.21.1-26.6.0.jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found library file "kotlin-stdlib-2.1.20.jar" [parent: ldlib2-neoforge-1.21.1-2.2.51-all.jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found mod file "sable-companion-common-1.21.1-1.6.0.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found mod file "flywheel-neoforge-1.21.1-1.0.6.jar" [parent: create-1.21.1-6.0.10 (5).jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found mod file "simplebedrockmodel-2.6.4-neoforge-mc1.21.1.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found library file "commons-math3-3.6.1.jar" [parent: tacz-neoforge-1.21.1-1.2.0-hotfix2.jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found library file "yoga-1.0.0.jar" [parent: ldlib2-neoforge-1.21.1-2.2.51-all.jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found library file "taffy-1.1.5.jar" [parent: ldlib2-neoforge-1.21.1-2.2.51-all.jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found mod file "veil-neoforge-1.21.1-4.3.2.jar" [parent: sable-neoforge-1.21.1-2.0.6.jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found mod file "dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found library file "commonmark-0.24.0.jar" [parent: create-stockmarket-1.1.1+mc1.21.1.jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found mod file "better-advanced-tooltips-2101.1.0-build.1.jar" [parent: kubejs-neoforge-2101.7.2-build.381.jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found library file "battery-2.0.0.jar" [parent: dynamic-fps-3.11.4+minecraft-1.21.0-neoforge (1).jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found library file "molang-compiler-3.1.1.19.jar" [parent: veil-neoforge-1.21.1-4.3.2.jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found library file "animated-gif-lib-for-java-animated-gif-lib-1.7.jar" [parent: kubejs-neoforge-2101.7.2-build.381.jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found gamelibrary file "Registrate-MC1.21-1.3.0+67.jar" [parent: create-1.21.1-6.0.10 (5).jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found library file "tiny-java-server-1.0.0-build.33.jar" [parent: kubejs-neoforge-2101.7.2-build.381.jar, locator: jarinjar]
+[01:05:19] [main/INFO]: Found mod file "dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.3.3.jar" [parent: create-aeronautics-bundled-1.21.1-1.3.3.jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: Found mod file "mezz_config-1.21.1-neoforge-0.7.5.jar" [parent: mezz_config-1.21.1-neoforge-0.7.5-standalone.jar, locator: jarinjar, reader: mod manifest]
+[01:05:19] [main/INFO]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		AeronauticsCompat 1.1.3 (aeronauticscompat)
+		AppleSkin 3.0.9+mc1.21 (appleskin)
+		Better Advanced Tooltips 2101.1.0-build.1 (betteradvancedtooltips)
+		BetterF3 11.0.3 (betterf3)
+		CBC Advanced Technology 0.1.4c-1.21.1 (cbc_at)
+		CBC Enhanced Shells 1.5.1 (cbc_enhanced_shells)
+		Cloth Config v15 API 15.0.166 (cloth_config)
+		Create 6.0.10 (create)
+		Create Aeronautics 1.3.3 (aeronautics)
+		Create Aeronautics 1.3.3 (aeronautics_bundled)
+		Create Aeronautics Lift Fix 1.0.0 (ldfix)
+		Create Aeronautics: Delivery Required 1.0.2 (createdeliveryrequired)
+		Create Aeronautics: Transmission & Linkage 0.2.9 (aeronautics_utility_objects)
+		Create Big Cannons 5.11.7 (createbigcannons)
+		Create Deco 2.1.3 (createdeco)
+		Create Diesel Generators 1.21.1-1.3.16 (createdieselgenerators)
+		Create Liquid Fuel 3.0.0-1.21.1 (createliquidfuel)
+		Create More: Parallel Pipes 2.0.2 (cmparallelpipes)
+		Create Offroad 1.3.3 (offroad)
+		Create Pipes n Physics 3.4.0 (pipesnphysics)
+		Create Propulsion: Simulated 2.1 (createpropulsion)
+		Create Simulated 1.3.3 (simulated)
+		Create Tweaked Controllers 1.21.1-1.2.7 (create_tweaked_controllers)
+		Create: Aeroworks 1.5.0 (aeroworks)
+		Create: Circuit Board 1.0.0 (createcircuitboard)
+		Create: Connected 1.3.4-mc1.21.1 (create_connected)
+		Create: Copper and Zinc 2.0.0 (create_copper_and_zinc)
+		Create: Copycats+ 3.0.11+mc.1.21.1-neoforge (copycats)
+		Create: Escalated 1.3.2 (escalated)
+		Create: Interiors 0.6.1 (interiors)
+		Create: Power Loader 2.0.5-mc1.21.1 (create_power_loader)
+		Create: Radars 5.1.3-1.21.1 (create_radar)
+		Create: Redstone Link GUI 1.21.1-1.9.3 (createredstonelinkgui)
+		Create: Sky Village 0.0.38 (create_sky_village)
+		Create: Stock Market 1.1.1 (stockmarket)
+		Create: The Factory Must Grow 1.3.3a-community (tfmg)
+		Create: Ultimate Factory 2.2.4 (create_ultimate_factory)
+		Dynamic FPS 3.11.4 (dynamic_fps)
+		Entity Texture Features 7.2.10 (entity_texture_features)
+		Etched 5.1.0 (etched)
+		Flywheel 1.0.6 (flywheel)
+		Just Enough Items 19.76.1.484 (jei)
+		Kaleidoscope Tavern 1.2.0-neoforge+mc1.21.1 (kaleidoscope_tavern)
+		KubeJS 2101.7.2-build.381 (kubejs)
+		LowDragLib2 2.2.51 (ldlib2)
+		MezzConfig 0.7.5 (mezz_config)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.268 (neoforge)
+		Ponder 1.0.82+mc1.21.1 (ponder)
+		PonderJS 1.21.1-2.4.0 (ponderjs)
+		Ragdollified 1.2.2 (ragdollified)
+		Ragdollified Player Corpse 0.2.3-BETA (ragdollifiedpc)
+		Ragdollified Reactions 0.1.3-BETA (ragdollifiedreactions)
+		Rhino 2101.2.7-build.85 (rhino)
+		Ritchie's Projectile Library 2.1.2 (ritchiesprojectilelib)
+		Sable 2.0.6 (sable)
+		Sable Companion 1.6.0 (sablecompanion)
+		Simple Voice Chat 1.21.1-2.6.22 (voicechat)
+		SimpleBedrockModel 2.6.4-neoforge-mc1.21.1 (simplebedrockmodel)
+		Timeless & Classics Guns: Zero 1.2.0-hotfix2 (tacz)
+		Veil 4.3.2 (veil)
+		Xaero's Minimap 26.6.0 (xaerominimap)
+		Xaero's World Map 1.47.0 (xaeroworldmap)
+		XaeroLib 1.7.3 (xaerolib)
+		Zarith 0.4.0 (zarith)
+[01:05:19] [main/INFO]: Loading coremod script-engine for [xaeroworldmap, xaerominimap]
+[01:05:20] [main/INFO]: Compatibility level set to JAVA_17
+[01:05:20] [main/INFO]: Compatibility level set to JAVA_18
+[01:05:20] [main/INFO]: Compatibility level set to JAVA_21
+[01:05:21] [main/INFO]: Launching target 'forgeclient' with arguments [--version, north, --gameDir, C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north, --assetsDir, C:\Users\Alexey\AppData\Roaming\.minecraft\assets, --uuid, 2624a2e5c88348a89bb740f14ada94e2, --username, Myhamorich228, --assetIndex, 17, --accessToken, ❄❄❄❄❄❄❄❄, --clientId, null, --xuid, null, --userType, mojang, --versionType, modified, --width, 925, --height, 530]
+[01:05:21] [main/WARN]: Reference map 'create_tweaked_controllers.refmap.json' for create_tweaked_controllers.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'aeronautics.refmap.json' for aeronautics.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'xaerolib.refmap.json' for xaerolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'tacz.refmap.json' for tacz.compat.acceleratedrendering.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'kaleidoscope_tavern.refmap.json' for kaleidoscope_tavern.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'xaeroworldmap.refmap.json' for xaeroworldmap.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'simulated.refmap.json' for simulated.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'createdieselgenerators.refmap.json' for createdieselgenerators.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'offroad.refmap.json' for offroad.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'create_connected.refmap.json' for create_connected.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'ponder.refmap.json' for ponder-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'tfmg.refmap.json' for tfmg.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/INFO]: Using Vanilla renderer mixins
+[01:05:21] [main/INFO]: Using Vanilla renderer mixins
+[01:05:21] [main/WARN]: Reference map 'pipesnphysics.refmap.json' for pipesnphysics.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'pipesnphysics.refmap.json' for pipesnphysics.sable.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'simplebedrockmodel.refmap.json' for simplebedrockmodel.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'xaerominimap.refmap.json' for xaerohud.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'xaerominimap.refmap.json' for xaerominimap.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'CreateLiquidFuel.refmap.json' for createliquidfuel.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'createradar.refmap.json' for create_radar.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'create_power_loader.refmap.json' for create_power_loader.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Reference map 'createpropulsion.refmap.json' for createpropulsion.mixins.json could not be read. If this is a development environment you can ignore this message
+[01:05:21] [main/WARN]: Error loading class: xfacthd/framedblocks/common/blockentity/doubled/slab/FramedAdjustableDoubleBlockEntity (java.lang.ClassNotFoundException: xfacthd.framedblocks.common.blockentity.doubled.slab.FramedAdjustableDoubleBlockEntity)
+[01:05:21] [main/WARN]: @Mixin target xfacthd.framedblocks.common.blockentity.doubled.slab.FramedAdjustableDoubleBlockEntity was not found createbigcannons.mixins.json:compat.framedblocks.FramedAdjustableDoubleBlockEntityAccessor from mod createbigcannons
+[01:05:21] [main/WARN]: Error loading class: net/irisshaders/iris/pipeline/PipelineManager (java.lang.ClassNotFoundException: net.irisshaders.iris.pipeline.PipelineManager)
+[01:05:21] [main/WARN]: @Mixin target net.irisshaders.iris.pipeline.PipelineManager was not found veil.neoforge.mixins.json:client.perspective.iris.PipelineManagerMixin from mod veil
+[01:05:21] [main/WARN]: Error loading class: me/jellysquid/mods/lithium/common/ai/pathing/PathNodeDefaults (java.lang.ClassNotFoundException: me.jellysquid.mods.lithium.common.ai.pathing.PathNodeDefaults)
+[01:05:21] [main/WARN]: Error loading class: net/raphimc/immediatelyfast/feature/core/BatchableBufferSource (java.lang.ClassNotFoundException: net.raphimc.immediatelyfast.feature.core.BatchableBufferSource)
+[01:05:21] [main/WARN]: Error loading class: net/irisshaders/batchedentityrendering/impl/FullyBufferedMultiBufferSource (java.lang.ClassNotFoundException: net.irisshaders.batchedentityrendering.impl.FullyBufferedMultiBufferSource)
+[01:05:21] [main/WARN]: Error loading class: net/irisshaders/iris/layer/InnerWrappedRenderType (java.lang.ClassNotFoundException: net.irisshaders.iris.layer.InnerWrappedRenderType)
+[01:05:21] [main/WARN]: Error loading class: net/irisshaders/iris/layer/OuterWrappedRenderType (java.lang.ClassNotFoundException: net.irisshaders.iris.layer.OuterWrappedRenderType)
+[01:05:21] [main/WARN]: Error loading class: dev/tr7zw/skinlayers/render/CustomizableModelPart (java.lang.ClassNotFoundException: dev.tr7zw.skinlayers.render.CustomizableModelPart)
+[01:05:22] [main/WARN]: Error loading class: riftyboi/cbcmodernwarfare/cannon_control/contraption/MountedMunitionsLauncherContraption (java.lang.ClassNotFoundException: riftyboi.cbcmodernwarfare.cannon_control.contraption.MountedMunitionsLauncherContraption)
+[01:05:22] [main/WARN]: Error loading class: riftyboi/cbcmodernwarfare/munitions/munitions_contraption_launcher/guidance/infrared_homing/InfraredSeekerGuidanceBlockEntity (java.lang.ClassNotFoundException: riftyboi.cbcmodernwarfare.munitions.munitions_contraption_launcher.guidance.infrared_homing.InfraredSeekerGuidanceBlockEntity)
+[01:05:22] [main/WARN]: Error loading class: org/jetbrains/annotations/ApiStatus$ScheduledForRemoval (java.lang.ClassNotFoundException: org.jetbrains.annotations.ApiStatus$ScheduledForRemoval)
+[01:05:22] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[20дек.2026 01:05:23.694] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 229 Datafixer optimizations took 361 milliseconds
+[20дек.2026 01:05:27.752] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Alexey/AppData/Roaming/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23241!/assets/.mcassetsroot' uses unexpected schema
+[20дек.2026 01:05:27.752] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Alexey/AppData/Roaming/.minecraft/libraries/net/minecraft/client/1.21.1-20240808.144430/client-1.21.1-20240808.144430-srg.jar%23241!/data/.mcassetsroot' uses unexpected schema
+[20дек.2026 01:05:27.770] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[20дек.2026 01:05:27.808] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Myhamorich228
+[20дек.2026 01:05:27.938] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.3+5
+[20дек.2026 01:05:28.284] [modloading-worker-0/INFO] [Create Deco/]: Registering items for Create Deco
+[20дек.2026 01:05:28.297] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[20дек.2026 01:05:28.297] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[20дек.2026 01:05:28.297] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[20дек.2026 01:05:28.297] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlock
+[20дек.2026 01:05:28.311] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[20дек.2026 01:05:28.312] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[20дек.2026 01:05:28.312] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[20дек.2026 01:05:28.312] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlock
+[20дек.2026 01:05:28.327] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[20дек.2026 01:05:28.328] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[20дек.2026 01:05:28.328] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[20дек.2026 01:05:28.328] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.door.CopycatDoorBlock
+[20дек.2026 01:05:28.332] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[20дек.2026 01:05:28.332] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[20дек.2026 01:05:28.332] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[20дек.2026 01:05:28.332] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatGlassFluidPipeBlock
+[20дек.2026 01:05:28.333] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.268, for MC 1.21.1
+[20дек.2026 01:05:28.420] [modloading-worker-0/INFO] [Veil/]: Veil is initializing.
+[20дек.2026 01:05:28.452] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering common data for channel xaerolib:main!
+[20дек.2026 01:05:28.480] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering client data for channel xaerolib:main!
+[20дек.2026 01:05:28.598] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary common config for channel xaerolib:main!
+[20дек.2026 01:05:28.607] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading server config profiles for channel xaerolib:main!
+[20дек.2026 01:05:28.613] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary client config for channel xaerolib:main!
+[20дек.2026 01:05:28.619] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading client config profiles for channel xaerolib:main!
+[20дек.2026 01:05:28.625] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering common data for channel xaeroworldmap:main!
+[20дек.2026 01:05:28.629] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[20дек.2026 01:05:28.629] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[20дек.2026 01:05:28.629] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[20дек.2026 01:05:28.629] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlock
+[20дек.2026 01:05:28.633] [modloading-worker-0/INFO] [Create Deco/]: Registering blocks for Create Deco
+[20дек.2026 01:05:28.699] [modloading-worker-0/INFO] [Create Deco/]: Populating connected texture maps...
+[20дек.2026 01:05:28.704] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering client data for channel xaeroworldmap:main!
+[20дек.2026 01:05:28.743] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary common config for channel xaeroworldmap:main!
+[20дек.2026 01:05:28.743] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[20дек.2026 01:05:28.743] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[20дек.2026 01:05:28.744] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[20дек.2026 01:05:28.744] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.button.CopycatButtonBlock
+[20дек.2026 01:05:28.749] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading server config profiles for channel xaeroworldmap:main!
+[20дек.2026 01:05:28.754] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary client config for channel xaeroworldmap:main!
+[20дек.2026 01:05:28.759] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading client config profiles for channel xaeroworldmap:main!
+[20дек.2026 01:05:28.800] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[20дек.2026 01:05:28.800] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[20дек.2026 01:05:28.801] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[20дек.2026 01:05:28.801] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence.CopycatFenceBlock
+[20дек.2026 01:05:28.807] [modloading-worker-0/INFO] [LowDragLib2/]: LowDragLib2 is initializing on platform: NeoForge
+[20дек.2026 01:05:28.814] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[20дек.2026 01:05:28.814] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[20дек.2026 01:05:28.814] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[20дек.2026 01:05:28.814] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fence_gate.CopycatFenceGateBlock
+[20дек.2026 01:05:28.856] [modloading-worker-0/INFO] [Entity Texture Features/]: Loading Entity Texture Features, Has Anyone Really Been Far Even as Decided to Use Even Go Want to do Look More Like?
+[20дек.2026 01:05:28.867] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[20дек.2026 01:05:28.867] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[20дек.2026 01:05:28.867] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[20дек.2026 01:05:28.867] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.ladder.CopycatLadderBlock
+[20дек.2026 01:05:28.893] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[20дек.2026 01:05:28.893] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[20дек.2026 01:05:28.893] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[20дек.2026 01:05:28.893] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatPressurePlateBlock
+[20дек.2026 01:05:28.907] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[20дек.2026 01:05:28.908] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[20дек.2026 01:05:28.908] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[20дек.2026 01:05:28.908] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pressure_plate.CopycatWeightedPressurePlate
+[20дек.2026 01:05:28.978] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[20дек.2026 01:05:28.978] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[20дек.2026 01:05:28.978] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[20дек.2026 01:05:28.978] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.stairs.CopycatStairsBlock
+[20дек.2026 01:05:29.031] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[20дек.2026 01:05:29.031] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[20дек.2026 01:05:29.031] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[20дек.2026 01:05:29.031] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.trapdoor.CopycatTrapdoorBlock
+[20дек.2026 01:05:29.057] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[20дек.2026 01:05:29.057] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[20дек.2026 01:05:29.057] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[20дек.2026 01:05:29.057] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.wall.CopycatWallBlock
+[20дек.2026 01:05:29.096] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[20дек.2026 01:05:29.096] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[20дек.2026 01:05:29.096] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[20дек.2026 01:05:29.096] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlock
+[20дек.2026 01:05:29.123] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[20дек.2026 01:05:29.124] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[20дек.2026 01:05:29.124] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[20дек.2026 01:05:29.124] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlock
+[20дек.2026 01:05:29.138] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[20дек.2026 01:05:29.139] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[20дек.2026 01:05:29.139] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[20дек.2026 01:05:29.139] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlock
+[20дек.2026 01:05:29.172] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[20дек.2026 01:05:29.172] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[20дек.2026 01:05:29.172] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[20дек.2026 01:05:29.173] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useWithoutItem in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.pane.CopycatPaneBlock
+[20дек.2026 01:05:29.221] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.CCCopycatBlockEntity
+[20дек.2026 01:05:29.224] [modloading-worker-0/INFO] [stockmarket/]: [stockmarket] NeoForge entrypoint initialising
+[20дек.2026 01:05:29.225] [modloading-worker-0/INFO] [stockmarket/]: [stockmarket] Common init running
+[20дек.2026 01:05:29.227] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.foundation.copycat.multistate.MultiStateCopycatBlockEntity
+[20дек.2026 01:05:29.233] [modloading-worker-0/INFO] [Ragdollified Reactions/]: Ragdollified Reactions loaded
+[20дек.2026 01:05:29.238] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.shaft.CopycatShaftBlockEntity
+[20дек.2026 01:05:29.247] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.multistate.MultiStateCopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.cogwheel.CopycatCogWheelBlockEntity
+[20дек.2026 01:05:29.252] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatFluidPipeBlockEntity
+[20дек.2026 01:05:29.257] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.fluid_pipe.CopycatStraightPipeBlockEntity
+[20дек.2026 01:05:29.273] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-neoforge.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.copycatsplus.copycats.content.copycat.sliding_door.CopycatSlidingDoorBlockEntity
+[20дек.2026 01:05:29.341] [modloading-worker-0/INFO] [stockmarket/]: [NumismaticsCompat] Create: Numismatics present = false
+[20дек.2026 01:05:29.372] [modloading-worker-0/INFO] [createskyvillage.CreateSkyVillageMod/]: Initialized create_sky_village on NeoForge 0.0.38.
+[20дек.2026 01:05:29.381] [modloading-worker-0/INFO] [com.simibubi.create.Create/]: Create 6.0.10 initializing! Commit hash: ac0c444d9828da3453ae8cc65338e8de063286fb
+[20дек.2026 01:05:29.423] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: World Map found!
+[20дек.2026 01:05:29.423] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: No Optifine!
+[20дек.2026 01:05:29.423] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: No Vivecraft!
+[20дек.2026 01:05:29.453] [modloading-worker-0/INFO] [me.treyruffy.betterf3.BetterF3NeoForge/]: [BetterF3] Starting...
+[20дек.2026 01:05:29.454] [modloading-worker-0/INFO] [me.treyruffy.betterf3.BetterF3NeoForge/]: [BetterF3] Loading...
+[20дек.2026 01:05:29.463] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering common data for channel xaerominimap:main!
+[20дек.2026 01:05:29.492] [modloading-worker-0/INFO] [me.treyruffy.betterf3.BetterF3NeoForge/]: [BetterF3] All done!
+[20дек.2026 01:05:29.508] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering client data for channel xaerominimap:main!
+[20дек.2026 01:05:29.558] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary common config for channel xaerominimap:main!
+[20дек.2026 01:05:29.563] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading server config profiles for channel xaerominimap:main!
+[20дек.2026 01:05:29.564] [modloading-worker-0/WARN] [mixin/]: @Inject(@At("INVOKE")) Shift.BY=2 on create_connected.mixins.json:sequencedgearshift.SequencedGearshiftScreenMixin from mod create_connected::handler$bga000$create_connected$updateParamsOfRow exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
+[20дек.2026 01:05:29.571] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary client config for channel xaerominimap:main!
+[20дек.2026 01:05:29.578] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method onLoad in copycats-common.mixins.json:foundation.copycat.CopycatBlockEntityMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatBlockEntity
+[20дек.2026 01:05:29.579] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading client config profiles for channel xaerominimap:main!
+[20дек.2026 01:05:29.956] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-common.mixins.json:copycat.step.CopycatStepBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatStepBlock
+[20дек.2026 01:05:29.960] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method useItemOn in copycats-common.mixins.json:copycat.panel.CopycatPanelBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatPanelBlock
+[20дек.2026 01:05:29.960] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method mirror in copycats-common.mixins.json:copycat.panel.CopycatPanelBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatPanelBlock
+[20дек.2026 01:05:29.960] [modloading-worker-0/WARN] [mixin/]: Discarding @Unique public method rotate in copycats-common.mixins.json:copycat.panel.CopycatPanelBlockMixin from mod copycats because it already exists in com.simibubi.create.content.decoration.copycat.CopycatPanelBlock
+[20дек.2026 01:05:29.974] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[20дек.2026 01:05:29.978] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 3.179 milliseconds
+[20дек.2026 01:05:29.979] [modloading-worker-0/INFO] [io.github.ildimas.createdelivery.CreateDeliveryRequired/]: Create Aeronautics: Delivery Required LDLib2 integration loaded
+[20дек.2026 01:05:29.980] [modloading-worker-0/INFO] [io.github.ildimas.createdelivery.CreateDeliveryRequired/]: LDLib2 integration initialized for createdeliveryrequired
+[20дек.2026 01:05:30.020] [modloading-worker-0/INFO] [com.happysg.radar.CreateRadar/]: Initializing Create Radar!
+[20дек.2026 01:05:30.031] [modloading-worker-0/INFO] [KubeJS/]: Loading vanilla registries...
+[20дек.2026 01:05:30.041] [modloading-worker-0/INFO] [KubeJS/]: Looking for KubeJS plugins...
+[20дек.2026 01:05:30.045] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source kubejs
+[20дек.2026 01:05:30.049] [modloading-worker-0/INFO] [com.happysg.radar.CreateRadar/]: Registering Items!
+[20дек.2026 01:05:30.054] [modloading-worker-0/WARN] [KubeJS/]: Plugin dev.latvian.mods.kubejs.integration.architectury.ArchitecturyIntegration does not have required mod 'architectury' loaded, skipping
+[20дек.2026 01:05:30.054] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source createdieselgenerators
+[20дек.2026 01:05:30.070] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source ldlib2
+[20дек.2026 01:05:30.072] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source ponderjs
+[20дек.2026 01:05:30.074] [modloading-worker-0/INFO] [KubeJS/]: Found plugin source createpropulsion
+[20дек.2026 01:05:30.076] [modloading-worker-0/INFO] [KubeJS/]: Done in 33.88 ms
+[20дек.2026 01:05:30.102] [modloading-worker-0/INFO] [com.example.cbcenhancedshells.CBCEnhancedShells/]: CBC Enhanced Shells initialized — 96 variants loaded!
+[20дек.2026 01:05:30.120] [modloading-worker-0/INFO] [com.happysg.radar.CreateRadar/]: Registering blocks!
+[20дек.2026 01:05:30.125] [modloading-worker-0/INFO] [com.happysg.radar.CreateRadar/]: Registering entity types!
+[20дек.2026 01:05:30.176] [modloading-worker-0/INFO] [com.happysg.radar.CreateRadar/]: Registering block entity types!
+[20дек.2026 01:05:30.185] [modloading-worker-0/INFO] [com.happysg.radar.CreateRadar/]: Registering CreativeTabs!
+[20дек.2026 01:05:30.186] [modloading-worker-0/INFO] [com.happysg.radar.CreateRadar/]: Registering Lang!
+[20дек.2026 01:05:30.739] [modloading-worker-0/INFO] [KubeJS Startup/]: startup_scripts:main.js#2: Hello, World! (Loaded startup example script)
+[20дек.2026 01:05:30.740] [modloading-worker-0/INFO] [KubeJS Startup/]: Loaded script startup_scripts:main.js in 0.03 s
+[20дек.2026 01:05:30.742] [modloading-worker-0/INFO] [KubeJS Startup/]: Loaded 1/1 KubeJS startup scripts in 0.658 s with 0 errors and 0 warnings
+[20дек.2026 01:05:30.803] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded script client_scripts:cdr_contractor_ponder.js in 0.013 s
+[20дек.2026 01:05:30.807] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded script client_scripts:cdr_market_ponder.js in 0.004 s
+[20дек.2026 01:05:30.809] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded script client_scripts:cdr_p2p_ponder.js in 0.002 s
+[20дек.2026 01:05:30.809] [modloading-worker-0/INFO] [KubeJS Client/]: client_scripts:main.js#2: Hello, World! (Loaded client example script)
+[20дек.2026 01:05:30.809] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded script client_scripts:main.js in 0.0 s
+[20дек.2026 01:05:30.810] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded 4/4 KubeJS client scripts in 0.066 s with 0 errors and 0 warnings
+[20дек.2026 01:05:30.814] [modloading-worker-0/INFO] [KubeJS Startup/]: Validated 0 files in kubejs/assets/ in 1ms
+[20дек.2026 01:05:30.814] [modloading-worker-0/INFO] [KubeJS Startup/]: Validated 0 files in kubejs/data/ in 0ms
+[20дек.2026 01:05:31.022] [modloading-worker-0/INFO] [Create: Interiors/]: Create: Interiors v0.6.1 initializing! Create version: 6.0.10 on platform: NeoForge
+[20дек.2026 01:05:31.052] [modloading-worker-0/INFO] [dev.ryanhcode.sable.Sable/]: Sable loaded!
+[20дек.2026 01:05:31.062] [modloading-worker-0/WARN] [dev.ryanhcode.sable.Sable/]: NOTE: Sable is loaded with Flywheel. Sable contains extensive shader overrides and a full light-storage replacement. Expect this to cause compatibility issues. If issues arise, please report them to the Sable issue tracker (https://github.com/ryanhcode/sable/issues) instead of the Flywheel issue tracker.
+[20дек.2026 01:05:31.405] [modloading-worker-0/INFO] [io.github.ildimas.createdelivery.CreateDeliveryRequired/]: Ponder scripts exported to kubejs/client_scripts/
+[20дек.2026 01:05:39.775] [modloading-sync-worker/INFO] [createskyvillage.CreateSkyVillageMod/]: Loaded create_sky_village config from create_sky_village-common.toml
+[20дек.2026 01:05:39.776] [modloading-sync-worker/INFO] [createskyvillage.CreateSkyVillageMod/]: debugLogging=false, logBundledWorldgenSummary=true, enableSkyVillage=true, enableSkyVillageStructure=true, enableHighwindVillageStructure=true, useCompactSkyVillage=true, skyVillageSpawnChance=1.0, skyVillageSpacing=80, skyVillageSeparation=40, skyVillageHeightOffset=0, maxIslandSize=16, debugSkyVillageGeneration=false
+[20дек.2026 01:05:39.776] [modloading-sync-worker/INFO] [createskyvillage.CreateSkyVillageMod/]: Bundled structure: create_sky_village:skyvillage (chunk-safe template grid)
+[20дек.2026 01:05:39.776] [modloading-sync-worker/INFO] [createskyvillage.CreateSkyVillageMod/]: Bundled structure: create_sky_village:highwind_village (chunk-safe template grid)
+[20дек.2026 01:05:39.776] [modloading-sync-worker/INFO] [createskyvillage.CreateSkyVillageMod/]: Bundled placement data still comes from data/create_sky_village/worldgen/structure_set and cannot be hot-swapped safely from TOML alone.
+[20дек.2026 01:05:39.942] [Render thread/INFO] [tacz/GunPackFinder]: Start scanning for gun packs in C:\Users\Alexey\AppData\Roaming\.minecraft\versions\north\tacz
+[20дек.2026 01:05:40.085] [Render thread/INFO] [tacz/GunPackFinder]: - tacz_default_gun, Main namespace: tacz
+[20дек.2026 01:05:40.086] [Render thread/INFO] [tacz/GunPackFinder]: Found 1 possible gunpack(s) and added them to resource set.
+[20дек.2026 01:05:40.234] [Render thread/INFO] [Veil/]: GL Debug supported
+[20дек.2026 01:05:41.016] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: tacz_resources, vanilla, KubeJS Virtual Resource Pack [Before Mods, assets], mod_resources, mod/create_tweaked_controllers, mod/rhino, mod/createbigcannons, mod/createdeco, mod/copycats, mod/aeronautics, mod/xaerolib, mod/tacz, mod/aeronautics_bundled, mod/etched, mod/kaleidoscope_tavern, mod/ritchiesprojectilelib, mod/xaeroworldmap, mod/neoforge, mod/createredstonelinkgui, mod/veil, mod/escalated, mod/simulated, mod/zarith, mod/createdieselgenerators, mod/cloth_config, mod/ldlib2, mod/offroad, mod/create_connected, mod/create_copper_and_zinc, mod/entity_texture_features, mod/ragdollified, mod/ragdollifiedpc, mod/voicechat,voicechat_api, mod/cmparallelpipes, mod/create_ultimate_factory, mod/sablecompanion, mod/flywheel, mod/ponder, mod/stockmarket, mod/create, mod/interiors, mod/tfmg, mod/sable, mod/aeroworks, mod/ldfix, mod/aeronauticscompat, mod/pipesnphysics, mod/simplebedrockmodel, mod/xaerominimap, mod/ragdollifiedreactions, mod/createcircuitboard, mod/createliquidfuel, mod/create_sky_village, mod/aeronautics_utility_objects, mod/appleskin, mod/cbc_at, mod/create_radar, mod/dynamic_fps, mod/create_power_loader, mod/betterf3, mod/cbc_enhanced_shells, mod/mezz_config, mod/jei, mod/kubejs, mod/ponderjs, mod/createpropulsion, mod/betteradvancedtooltips, mod/createdeliveryrequired, black_icons, high_contrast, KubeJS Virtual Resource Pack [Internal, assets], KubeJS Virtual Resource Pack [After Mods, assets], KubeJS File Resource Pack [assets], KubeJS Virtual Resource Pack [Last, assets], ldlib2
+[20дек.2026 01:05:41.017] [Render thread/WARN] [net.minecraft.server.packs.PathPackResources/]: Non [a-z0-9_.-] character in namespace LICENSE in pack , ignoring
+[20дек.2026 01:05:41.026] [Render thread/WARN] [net.minecraft.server.packs.PathPackResources/]: Non [a-z0-9_.-] character in namespace LICENSE in pack , ignoring
+[20дек.2026 01:05:41.036] [Worker-Main-5/INFO] [xaero.lib.XaeroLib/]: Loading XaeroLib common 1/2!
+[20дек.2026 01:05:41.042] [Worker-Main-11/INFO] [voicechat/]: [voicechat] Compatibility version 20
+[20дек.2026 01:05:41.069] [Worker-Main-8/INFO] [pipesnphysics/]: Common setup...
+[20дек.2026 01:05:41.070] [Worker-Main-8/INFO] [sh.rsap.aeronauticscompat.AeronauticsCompat/]: [AeronauticsCompat] Sable=true Etched=true WaterFrames=false Citadel=false
+[20дек.2026 01:05:41.102] [Worker-Main-3/INFO] [io.github.ildimas.createdelivery.CreateDeliveryRequired/]: Create Aeronautics: Delivery Required initialized
+[20дек.2026 01:05:41.125] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [copycats] Starting version check at https://raw.githubusercontent.com/copycats-plus/copycats/multiloader/update.json
+[20дек.2026 01:05:41.135] [Worker-Main-6/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.1.05.hex, loading
+[20дек.2026 01:05:41.155] [Worker-Main-11/INFO] [voicechat/]: [voicechat] Loading plugins
+[20дек.2026 01:05:41.165] [Worker-Main-11/INFO] [voicechat/]: [voicechat] Loaded 0 plugin(s)
+[20дек.2026 01:05:41.165] [Worker-Main-11/INFO] [voicechat/]: [voicechat] Initializing plugins
+[20дек.2026 01:05:41.165] [Worker-Main-11/INFO] [voicechat/]: [voicechat] Initialized 0 plugin(s)
+[20дек.2026 01:05:41.174] [Render thread/INFO] [KubeJS Client/]: Client resource reload complete!
+[20дек.2026 01:05:41.212] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:shoot_cool_down for minecraft:living_entity
+[20дек.2026 01:05:41.213] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:melee_cool_down for minecraft:living_entity
+[20дек.2026 01:05:41.213] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:reload_state for minecraft:living_entity
+[20дек.2026 01:05:41.213] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:aiming_progress for minecraft:living_entity
+[20дек.2026 01:05:41.213] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:draw_cool_down for minecraft:living_entity
+[20дек.2026 01:05:41.213] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_aiming for minecraft:living_entity
+[20дек.2026 01:05:41.213] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:sprint_time for minecraft:living_entity
+[20дек.2026 01:05:41.213] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:is_bolting for minecraft:living_entity
+[20дек.2026 01:05:41.213] [Render thread/INFO] [tacz/SYNCED_ENTITY_DATA_TAC_COPY]: Registered synced data key tacz:throwable_using for minecraft:living_entity
+[20дек.2026 01:05:41.224] [Render thread/INFO] [com.happysg.radar.CreateRadar/]: Registering Display Sources!
+[20дек.2026 01:05:41.265] [Worker-Main-1/INFO] [LowDragLib2/]: Listed the assets of 65 namespaces in the mods' jars in 96 ms
+[20дек.2026 01:05:41.276] [Worker-Main-5/ERROR] [net.minecraft.Util/]: Invalid path in pack: createdeco:textures/block/palettes/decals/BLANK_decal_dont_use.png, ignoring
+[20дек.2026 01:05:41.567] [Worker-Main-5/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite kaleidoscope_tavern:block/deco/painting/tartaric_acid: [2]
+[20дек.2026 01:05:41.615] [Worker-Main-11/INFO] [xaero.lib.XaeroLib/]: Loading XaeroLib client 1/2!
+[20дек.2026 01:05:41.616] [Worker-Main-6/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_jp_patch-15.1.05.hex, loading
+[20дек.2026 01:05:41.650] [Worker-Main-4/INFO] [xaero.map.WorldMap/]: Loading Xaero's World Map - Stage 1/2
+[20дек.2026 01:05:41.684] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [copycats] Found status: AHEAD Current: 3.0.11+mc.1.21.1-neoforge Target: null
+[20дек.2026 01:05:41.684] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create_connected] Starting version check at https://raw.githubusercontent.com/hlysine/create_connected/main/update.json
+[20дек.2026 01:05:41.742] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create_connected] Found status: UP_TO_DATE Current: 1.3.4-mc1.21.1 Target: null
+[20дек.2026 01:05:41.742] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [voicechat] Starting version check at https://update.maxhenkel.de/neoforge/voicechat
+[20дек.2026 01:05:41.761] [Worker-Main-4/INFO] [xaero.minimap.XaeroMinimap/]: Loading Xaero's Minimap - Stage 1/2
+[20дек.2026 01:05:41.768] [Worker-Main-7/INFO] [voicechat/]: [voicechat] Initializing Opus
+[20дек.2026 01:05:41.804] [Worker-Main-7/INFO] [voicechat/]: [voicechat] Successfully initialized Opus
+[20дек.2026 01:05:41.805] [Worker-Main-7/INFO] [voicechat/]: [voicechat] Initializing RNNoise
+[20дек.2026 01:05:41.830] [Worker-Main-7/INFO] [voicechat/]: [voicechat] Successfully initialized RNNoise
+[20дек.2026 01:05:41.832] [Worker-Main-7/INFO] [voicechat/]: [voicechat] Initializing Speex
+[20дек.2026 01:05:41.856] [Worker-Main-7/INFO] [voicechat/]: [voicechat] Successfully initialized Speex
+[20дек.2026 01:05:41.857] [Worker-Main-7/INFO] [voicechat/]: [voicechat] Initializing LAME
+[20дек.2026 01:05:41.876] [Worker-Main-7/INFO] [voicechat/]: [voicechat] Successfully initialized LAME
+[20дек.2026 01:05:41.887] [Worker-Main-7/INFO] [voicechat/]: [voicechat] Using Cloth Config GUI
+[20дек.2026 01:05:41.927] [Worker-Main-7/WARN] [net.minecraft.client.renderer.texture.SpriteLoader/]: Texture tfmg:block/diagonal_cable_block with size 24x24 limits mip level from 4 to 3
+[20дек.2026 01:05:41.927] [Worker-Main-7/WARN] [net.minecraft.client.renderer.texture.SpriteLoader/]: Texture create_radar:block/shield_jammer with size 18x18 limits mip level from 3 to 1
+[20дек.2026 01:05:42.058] [Worker-Main-10/INFO] [io.github.ildimas.createdelivery.CreateDeliveryRequired/]: Create Aeronautics: Delivery Required client initialized
+[20дек.2026 01:05:42.143] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [voicechat] Found status: OUTDATED Current: 1.21.1-2.6.22 Target: 1.21.1-2.6.28
+[20дек.2026 01:05:42.143] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create] Starting version check at https://api.modrinth.com/updates/create/forge_updates.json?neoforge=only
+[20дек.2026 01:05:42.630] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create] Found status: OUTDATED Current: 6.0.10 Target: 6.0.10+mc1.21.1
+[20дек.2026 01:05:42.630] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [tfmg] Starting version check at https://github.com/Metallurgists-of-Create/Create-TFMG-CE/raw/refs/heads/1.21.1/updates.json
+[20дек.2026 01:05:43.411] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [tfmg] Found status: UP_TO_DATE Current: 1.3.3a-community Target: null
+[20дек.2026 01:05:43.411] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [dynamic_fps] Starting version check at https://api.lostluma.net/updates/dynamic-fps?platform=neoforge
+[20дек.2026 01:05:43.588] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:block_block' referenced from: tfmg:block/electric_diode/block: java.io.FileNotFoundException: minecraft:models/block_block.json
+[20дек.2026 01:05:43.625] [Render thread/INFO] [xaero.map.WorldMap/]: Loading Xaero's World Map - Stage 2/2
+[20дек.2026 01:05:43.628] [Render thread/INFO] [xaero.map.WorldMap/]: New world map region cache hash code: -1699440651
+[20дек.2026 01:05:43.728] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/rocket_pod/cast_iron_assembled_rocket_pod_rail' referenced from: cbc_at:block/rocket_pod/cast_iron_assembled_rocket_pod_rail: java.io.FileNotFoundException: cbc_at:models/block/rocket_pod/cast_iron_assembled_rocket_pod_rail.json
+[20дек.2026 01:05:43.728] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/rocket_pod/bronze_assembled_rocket_pod_rail' referenced from: cbc_at:block/rocket_pod/bronze_assembled_rocket_pod_rail: java.io.FileNotFoundException: cbc_at:models/block/rocket_pod/bronze_assembled_rocket_pod_rail.json
+[20дек.2026 01:05:43.728] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/rocket_pod/steel_assembled_rocket_pod_rail' referenced from: cbc_at:block/rocket_pod/steel_assembled_rocket_pod_rail: java.io.FileNotFoundException: cbc_at:models/block/rocket_pod/steel_assembled_rocket_pod_rail.json
+[20дек.2026 01:05:43.729] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/medium_rocket_rail/wrought_iron_assembled_medium_rocket_rail' referenced from: cbc_at:block/medium_rocket_rail/wrought_iron_assembled_medium_rocket_rail: java.io.FileNotFoundException: cbc_at:models/block/medium_rocket_rail/wrought_iron_assembled_medium_rocket_rail.json
+[20дек.2026 01:05:43.733] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/twin_autocannon/cast_iron_assembled_vert_twin_autocannon_silencer' referenced from: cbc_at:block/twin_autocannon/cast_iron_assembled_vert_twin_autocannon_silencer: java.io.FileNotFoundException: cbc_at:models/block/twin_autocannon/cast_iron_assembled_vert_twin_autocannon_silencer.json
+[20дек.2026 01:05:43.734] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/twin_autocannon/cast_iron_assembled_vert_twin_autocannon_muzzle_brake' referenced from: cbc_at:block/twin_autocannon/cast_iron_assembled_vert_twin_autocannon_muzzle_brake: java.io.FileNotFoundException: cbc_at:models/block/twin_autocannon/cast_iron_assembled_vert_twin_autocannon_muzzle_brake.json
+[20дек.2026 01:05:43.738] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_cast_iron_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=true,facing=up,waterlogged=true'
+[20дек.2026 01:05:43.738] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_cast_iron_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=true,facing=down,waterlogged=true'
+[20дек.2026 01:05:43.738] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_cast_iron_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=true,facing=up,waterlogged=false'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_cast_iron_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=true,facing=south,waterlogged=false'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_cast_iron_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=true,facing=west,waterlogged=true'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_cast_iron_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=true,facing=north,waterlogged=false'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_cast_iron_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=true,facing=down,waterlogged=false'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_cast_iron_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=true,facing=east,waterlogged=true'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_cast_iron_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=true,facing=south,waterlogged=true'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_cast_iron_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=true,facing=north,waterlogged=true'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_cast_iron_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=true,facing=east,waterlogged=false'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_cast_iron_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=true,facing=west,waterlogged=false'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_bronze_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_bronze_rocket_pod_rail#assembled=true,facing=up,waterlogged=false'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_bronze_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_bronze_rocket_pod_rail#assembled=true,facing=north,waterlogged=false'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_bronze_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_bronze_rocket_pod_rail#assembled=true,facing=south,waterlogged=true'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_bronze_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_bronze_rocket_pod_rail#assembled=true,facing=down,waterlogged=true'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_bronze_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_bronze_rocket_pod_rail#assembled=true,facing=south,waterlogged=false'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_bronze_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_bronze_rocket_pod_rail#assembled=true,facing=west,waterlogged=true'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_bronze_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_bronze_rocket_pod_rail#assembled=true,facing=east,waterlogged=true'
+[20дек.2026 01:05:43.739] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_bronze_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_bronze_rocket_pod_rail#assembled=true,facing=west,waterlogged=false'
+[20дек.2026 01:05:43.740] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_bronze_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_bronze_rocket_pod_rail#assembled=true,facing=down,waterlogged=false'
+[20дек.2026 01:05:43.740] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_bronze_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_bronze_rocket_pod_rail#assembled=true,facing=north,waterlogged=true'
+[20дек.2026 01:05:43.740] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_bronze_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_bronze_rocket_pod_rail#assembled=true,facing=east,waterlogged=false'
+[20дек.2026 01:05:43.740] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.BlockStateModelLoader/]: Exception loading blockstate definition: 'cbc_at:blockstates/unbored_bronze_rocket_pod_rail.json' missing model for variant: 'cbc_at:unbored_bronze_rocket_pod_rail#assembled=true,facing=up,waterlogged=true'
+[20дек.2026 01:05:43.744] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/autocannon/unbored_cast_iron_assembled_autocannon_silencer' referenced from: cbc_at:block/autocannon/unbored_cast_iron_assembled_autocannon_silencer: java.io.FileNotFoundException: cbc_at:models/block/autocannon/unbored_cast_iron_assembled_autocannon_silencer.json
+[20дек.2026 01:05:43.744] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/autocannon/unbored_bronze_assembled_autocannon_silencer' referenced from: cbc_at:block/autocannon/unbored_bronze_assembled_autocannon_silencer: java.io.FileNotFoundException: cbc_at:models/block/autocannon/unbored_bronze_assembled_autocannon_silencer.json
+[20дек.2026 01:05:43.745] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/autocannon/unbored_steel_assembled_autocannon_silencer' referenced from: cbc_at:block/autocannon/unbored_steel_assembled_autocannon_silencer: java.io.FileNotFoundException: cbc_at:models/block/autocannon/unbored_steel_assembled_autocannon_silencer.json
+[20дек.2026 01:05:43.745] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/autocannon/unbored_cast_iron_assembled_autocannon_muzzle_brake' referenced from: cbc_at:block/autocannon/unbored_cast_iron_assembled_autocannon_muzzle_brake: java.io.FileNotFoundException: cbc_at:models/block/autocannon/unbored_cast_iron_assembled_autocannon_muzzle_brake.json
+[20дек.2026 01:05:43.745] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/autocannon/unbored_bronze_assembled_autocannon_muzzle_brake' referenced from: cbc_at:block/autocannon/unbored_bronze_assembled_autocannon_muzzle_brake: java.io.FileNotFoundException: cbc_at:models/block/autocannon/unbored_bronze_assembled_autocannon_muzzle_brake.json
+[20дек.2026 01:05:43.746] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/autocannon/unbored_steel_assembled_autocannon_muzzle_brake' referenced from: cbc_at:block/autocannon/unbored_steel_assembled_autocannon_muzzle_brake: java.io.FileNotFoundException: cbc_at:models/block/autocannon/unbored_steel_assembled_autocannon_muzzle_brake.json
+[20дек.2026 01:05:43.840] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [dynamic_fps] Found status: UP_TO_DATE Current: 3.11.4 Target: null
+[20дек.2026 01:05:43.840] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create_power_loader] Starting version check at https://raw.githubusercontent.com/hlysine/create_power_loader/main/update.json
+[20дек.2026 01:05:43.865] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_31' referenced from: minecraft:compass_31: java.io.FileNotFoundException: minecraft:models/compass_31.json
+[20дек.2026 01:05:43.865] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_30' referenced from: minecraft:compass_30: java.io.FileNotFoundException: minecraft:models/compass_30.json
+[20дек.2026 01:05:43.865] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_11' referenced from: minecraft:compass_11: java.io.FileNotFoundException: minecraft:models/compass_11.json
+[20дек.2026 01:05:43.865] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_10' referenced from: minecraft:compass_10: java.io.FileNotFoundException: minecraft:models/compass_10.json
+[20дек.2026 01:05:43.866] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_09' referenced from: minecraft:compass_09: java.io.FileNotFoundException: minecraft:models/compass_09.json
+[20дек.2026 01:05:43.866] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass' referenced from: minecraft:compass: java.io.FileNotFoundException: minecraft:models/compass.json
+[20дек.2026 01:05:43.867] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/heavy_autocannon/bronze_recoil_spring' referenced from: cbc_at:block/heavy_autocannon/bronze_recoil_spring: java.io.FileNotFoundException: cbc_at:models/block/heavy_autocannon/bronze_recoil_spring.json
+[20дек.2026 01:05:43.867] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_01' referenced from: minecraft:compass_01: java.io.FileNotFoundException: minecraft:models/compass_01.json
+[20дек.2026 01:05:43.867] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_25' referenced from: minecraft:compass_25: java.io.FileNotFoundException: minecraft:models/compass_25.json
+[20дек.2026 01:05:43.867] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_00' referenced from: minecraft:compass_00: java.io.FileNotFoundException: minecraft:models/compass_00.json
+[20дек.2026 01:05:43.867] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_24' referenced from: minecraft:compass_24: java.io.FileNotFoundException: minecraft:models/compass_24.json
+[20дек.2026 01:05:43.867] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_03' referenced from: minecraft:compass_03: java.io.FileNotFoundException: minecraft:models/compass_03.json
+[20дек.2026 01:05:43.867] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_27' referenced from: minecraft:compass_27: java.io.FileNotFoundException: minecraft:models/compass_27.json
+[20дек.2026 01:05:43.867] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_28' referenced from: minecraft:compass_28: java.io.FileNotFoundException: minecraft:models/compass_28.json
+[20дек.2026 01:05:43.867] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_02' referenced from: minecraft:compass_02: java.io.FileNotFoundException: minecraft:models/compass_02.json
+[20дек.2026 01:05:43.867] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_26' referenced from: minecraft:compass_26: java.io.FileNotFoundException: minecraft:models/compass_26.json
+[20дек.2026 01:05:43.868] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_05' referenced from: minecraft:compass_05: java.io.FileNotFoundException: minecraft:models/compass_05.json
+[20дек.2026 01:05:43.868] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_06' referenced from: minecraft:compass_06: java.io.FileNotFoundException: minecraft:models/compass_06.json
+[20дек.2026 01:05:43.868] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_04' referenced from: minecraft:compass_04: java.io.FileNotFoundException: minecraft:models/compass_04.json
+[20дек.2026 01:05:43.868] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_29' referenced from: minecraft:compass_29: java.io.FileNotFoundException: minecraft:models/compass_29.json
+[20дек.2026 01:05:43.868] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_08' referenced from: minecraft:compass_08: java.io.FileNotFoundException: minecraft:models/compass_08.json
+[20дек.2026 01:05:43.868] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_07' referenced from: minecraft:compass_07: java.io.FileNotFoundException: minecraft:models/compass_07.json
+[20дек.2026 01:05:43.868] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_21' referenced from: minecraft:compass_21: java.io.FileNotFoundException: minecraft:models/compass_21.json
+[20дек.2026 01:05:43.869] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_20' referenced from: minecraft:compass_20: java.io.FileNotFoundException: minecraft:models/compass_20.json
+[20дек.2026 01:05:43.869] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_23' referenced from: minecraft:compass_23: java.io.FileNotFoundException: minecraft:models/compass_23.json
+[20дек.2026 01:05:43.869] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_22' referenced from: minecraft:compass_22: java.io.FileNotFoundException: minecraft:models/compass_22.json
+[20дек.2026 01:05:43.869] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/heavy_autocannon/cast_iron_recoil_spring' referenced from: cbc_at:block/heavy_autocannon/cast_iron_recoil_spring: java.io.FileNotFoundException: cbc_at:models/block/heavy_autocannon/cast_iron_recoil_spring.json
+[20дек.2026 01:05:43.870] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'cbc_at:block/heavy_autocannon/steel_recoil_spring' referenced from: cbc_at:block/heavy_autocannon/steel_recoil_spring: java.io.FileNotFoundException: cbc_at:models/block/heavy_autocannon/steel_recoil_spring.json
+[20дек.2026 01:05:43.870] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_13' referenced from: minecraft:compass_13: java.io.FileNotFoundException: minecraft:models/compass_13.json
+[20дек.2026 01:05:43.870] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_12' referenced from: minecraft:compass_12: java.io.FileNotFoundException: minecraft:models/compass_12.json
+[20дек.2026 01:05:43.870] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_15' referenced from: minecraft:compass_15: java.io.FileNotFoundException: minecraft:models/compass_15.json
+[20дек.2026 01:05:43.870] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_14' referenced from: minecraft:compass_14: java.io.FileNotFoundException: minecraft:models/compass_14.json
+[20дек.2026 01:05:43.871] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_18' referenced from: minecraft:compass_18: java.io.FileNotFoundException: minecraft:models/compass_18.json
+[20дек.2026 01:05:43.871] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_17' referenced from: minecraft:compass_17: java.io.FileNotFoundException: minecraft:models/compass_17.json
+[20дек.2026 01:05:43.871] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'minecraft:compass_19' referenced from: minecraft:compass_19: java.io.FileNotFoundException: minecraft:models/compass_19.json
+[20дек.2026 01:05:43.900] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [create_power_loader] Found status: UP_TO_DATE Current: 2.0.5-mc1.21.1 Target: null
+[20дек.2026 01:05:43.900] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [betterf3] Starting version check at https://api.modrinth.com/updates/betterf3/forge_updates.json
+[20дек.2026 01:05:44.080] [NeoForge Version Check/INFO] [net.neoforged.fml.VersionChecker/]: [betterf3] Found status: UP_TO_DATE Current: 11.0.3 Target: null
+[20дек.2026 01:05:44.767] [Render thread/INFO] [xaero.map.WorldMap/]: Registered player tracker system: map_synced
+[20дек.2026 01:05:44.770] [Render thread/INFO] [xaero.map.WorldMap/]: Xaero's WorldMap Mod: Xaero's minimap found!
+[20дек.2026 01:05:44.772] [Render thread/INFO] [xaero.map.WorldMap/]: Registered player tracker system: minimap_synced
+[20дек.2026 01:05:44.772] [Render thread/INFO] [xaero.map.WorldMap/]: No Optifine!
+[20дек.2026 01:05:44.772] [Render thread/INFO] [xaero.map.WorldMap/]: Xaero's World Map: No Vivecraft!
+[20дек.2026 01:05:44.791] [Render thread/WARN] [net.neoforged.fml.DeferredWorkQueue/LOADING]: Mod 'xaeroworldmap' took 1.165 s to run a deferred task.
+[20дек.2026 01:05:44.791] [Render thread/INFO] [com.raiiiden.ragdollified.Ragdollified/]: Entity Texture Features detected - ragdolls will keep the variant skin ETF picked
+[20дек.2026 01:05:44.793] [Render thread/INFO] [com.raiiiden.ragdollified.client.compat.BetterBloodOverlayCompat/]: Better Blood Overlay not found - ragdolls will render without blood
+[20дек.2026 01:05:44.794] [Render thread/INFO] [com.raiiiden.ragdollified.client.compat.VisualHealthCompat/]: Visual Health not found - ragdolls will render without damage textures
+[20дек.2026 01:05:44.794] [Render thread/INFO] [com.raiiiden.ragdollified.Ragdollified/]: Curios not found - ragdolls and corpses will render without curios
+[20дек.2026 01:05:44.795] [Render thread/INFO] [com.raiiiden.ragdollified.Ragdollified/]: GeckoLib not found - only vanilla armor will be rendered
+[20дек.2026 01:05:44.803] [Render thread/INFO] [xaero.minimap.XaeroMinimap/]: Loading Xaero's Minimap - Stage 2/2
+[20дек.2026 01:05:45.113] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:built_up_nethersteel_rifled_barrel#facing=up:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/built_up_nethersteel_barrel_side
+[20дек.2026 01:05:45.113] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=false,facing=north,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.113] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_breech#facing=up,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.113] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:block/twin_autocannon/bronze_recoil_spring#standalone:
+    minecraft:textures/atlas/blocks.png:minecraft:0
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_breech#facing=down,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_rail#assembled=false,facing=up,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_rail#assembled=false,facing=north,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_breech#facing=west,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_breech#facing=north,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_rail#assembled=false,facing=east,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_breech#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_rail#assembled=false,facing=north,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_rail#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_fume_extractor#facing=down:
+    minecraft:textures/atlas/blocks.png:minecraft:bronze_cannon_barrel_side
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_breech#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_breech#facing=west,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=false,facing=south,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_rail#assembled=false,facing=south,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_breech#facing=east,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_rail#assembled=false,facing=west,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_rail#assembled=false,facing=east,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model create_power_loader:brass_chunk_loader#inventory:
+    minecraft:textures/atlas/blocks.png:minecraft:axis
+    minecraft:textures/atlas/blocks.png:minecraft:axis_top
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_rail#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_breech#facing=east,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_rail#assembled=false,facing=south,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_fume_extractor#facing=west:
+    minecraft:textures/atlas/blocks.png:minecraft:bronze_cannon_barrel_side
+[20дек.2026 01:05:45.114] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_breech#facing=west,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.115] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_rail#assembled=false,facing=down,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.115] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_breech#facing=down,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.115] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_fume_extractor#facing=north:
+    minecraft:textures/atlas/blocks.png:minecraft:bronze_cannon_barrel_side
+[20дек.2026 01:05:45.115] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_breech#facing=up,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.115] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:heavy_autocannon_qfbreech_mould#inventory:
+    minecraft:textures/atlas/blocks.png:minecraft:cast_mould
+[20дек.2026 01:05:45.115] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_breech#facing=south,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.115] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_rail#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.115] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_breech#facing=west,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.115] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_fume_extractor#inventory:
+    minecraft:textures/atlas/blocks.png:minecraft:bronze_cannon_barrel_side
+[20дек.2026 01:05:45.115] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_rail#assembled=false,facing=up,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.115] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model create_connected:fan_soul_stripping_catalyst#inventory:
+    minecraft:textures/atlas/blocks.png:createnetherindustry:block/soul_stripping_block
+[20дек.2026 01:05:45.115] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_breech#facing=north,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.115] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_rail#assembled=false,facing=west,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_breech#facing=west,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model create_connected:fan_glooming_catalyst#:
+    minecraft:textures/atlas/blocks.png:twilightforest:block/deadrock
+    minecraft:textures/atlas/blocks.png:create_shimmer:block/ominous_campfire_fire
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_rail#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_rail#assembled=false,facing=down,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model create_connected:fan_transmutation_catalyst#:
+    minecraft:textures/atlas/blocks.png:create_shimmer:fluid/shimmer_flow
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_fume_extractor#inventory:
+    minecraft:textures/atlas/blocks.png:minecraft:bronze_cannon_barrel_side
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_rail#assembled=false,facing=west,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_breech#facing=down,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_rail#assembled=false,facing=south,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_breech#facing=south,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_breech#facing=down,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_breech#facing=west,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model create_connected:fan_ending_catalyst_dragons_breath#inventory:
+    minecraft:textures/atlas/blocks.png:create_dragons_plus:fluid/dragon_breath_flow
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_breech#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_rail#assembled=false,facing=down,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_breech#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model create_connected:fan_ending_catalyst_dragons_breath#:
+    minecraft:textures/atlas/blocks.png:create_dragons_plus:fluid/dragon_breath_flow
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_fume_extractor#facing=east:
+    minecraft:textures/atlas/blocks.png:minecraft:bronze_cannon_barrel_side
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_rail#assembled=false,facing=east,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_rail#assembled=false,facing=down,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_rail#assembled=false,facing=west,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_breech#facing=south,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_breech#facing=north,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_rail#assembled=false,facing=south,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_breech#facing=south,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.116] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_rail#assembled=false,facing=up,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_breech#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:wrought_iron_medium_rocket_rail_breech#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_medium_rocket_rail
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:heavy_autocannon_empty_cartridge#inventory:
+    minecraft:textures/atlas/blocks.png:minecraft:cartridge_side
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_rail#assembled=false,facing=up,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model create_power_loader:andesite_chunk_loader#inventory:
+    minecraft:textures/atlas/blocks.png:minecraft:axis
+    minecraft:textures/atlas/blocks.png:minecraft:axis_top
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_rail#assembled=false,facing=down,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model create_connected:fan_glooming_catalyst#inventory:
+    minecraft:textures/atlas/blocks.png:twilightforest:block/deadrock
+    minecraft:textures/atlas/blocks.png:create_shimmer:block/ominous_campfire_fire
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model create_connected:fan_enriched_catalyst#:
+    minecraft:textures/atlas/blocks.png:createnuclear:block/enriched_soul_soil
+    minecraft:textures/atlas/blocks.png:createnuclear:block/enriching/campfire/enriching_flame
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model tfmg:block/fuse_block/fuse#standalone:
+    minecraft:textures/atlas/blocks.png:tfmg:block/fuse_block
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_rail#assembled=false,facing=east,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_breech#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_rail#assembled=false,facing=north,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_breech#facing=east,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model create_connected:fan_enriched_catalyst#inventory:
+    minecraft:textures/atlas/blocks.png:createnuclear:block/enriched_soul_soil
+    minecraft:textures/atlas/blocks.png:createnuclear:block/enriching/campfire/enriching_flame
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_fume_extractor#facing=south:
+    minecraft:textures/atlas/blocks.png:minecraft:bronze_cannon_barrel_side
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_rail#assembled=false,facing=south,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_rail#assembled=false,facing=east,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_breech#facing=north,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_breech#facing=east,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model create_connected:fan_soul_stripping_catalyst#:
+    minecraft:textures/atlas/blocks.png:createnetherindustry:block/soul_stripping_block
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:built_up_nethersteel_rifled_barrel#facing=east:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/built_up_nethersteel_barrel_side
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model create_connected:fan_transmutation_catalyst#inventory:
+    minecraft:textures/atlas/blocks.png:create_shimmer:fluid/shimmer_flow
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=false,facing=east,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:block/twin_autocannon/cast_iron_vert_recoil_spring#standalone:
+    minecraft:textures/atlas/blocks.png:minecraft:0
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_rail#assembled=false,facing=up,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_fume_extractor#facing=up:
+    minecraft:textures/atlas/blocks.png:minecraft:bronze_cannon_barrel_side
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=false,facing=up,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:bronze_rocket_pod_breech#facing=up,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_breech#facing=north,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_breech#facing=up,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_breech#facing=down,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_breech#facing=south,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:wrought_iron_medium_rocket_rail#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_medium_rocket_rail
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_breech#facing=south,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_rail#assembled=false,facing=west,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.117] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:built_up_nethersteel_rifled_barrel#facing=down:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/built_up_nethersteel_barrel_side
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_breech#facing=up,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_breech#facing=down,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_rail#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_steel_rocket_pod_breech#facing=up,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_rail#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:built_up_nethersteel_rifled_barrel#inventory:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/built_up_nethersteel_barrel_side
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:block/twin_autocannon/bronze_vert_recoil_spring#standalone:
+    minecraft:textures/atlas/blocks.png:minecraft:0
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_breech#facing=north,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_breech#facing=east,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:built_up_nethersteel_rifled_barrel#facing=south:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/built_up_nethersteel_barrel_side
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_bronze_rocket_pod_rail#assembled=false,facing=north,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:steel_rocket_pod_breech#facing=east,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/bronze_rocket_pod
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:cast_iron_rocket_pod_rail#assembled=false,facing=north,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=false,facing=down,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:built_up_nethersteel_rifled_barrel#facing=west:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/built_up_nethersteel_barrel_side
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:block/twin_autocannon/cast_iron_recoil_spring#standalone:
+    minecraft:textures/atlas/blocks.png:minecraft:0
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:built_up_nethersteel_rifled_barrel#facing=north:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/built_up_nethersteel_barrel_side
+[20дек.2026 01:05:45.118] [Worker-Main-2/WARN] [net.minecraft.client.resources.model.ModelManager/]: Missing textures in model cbc_at:unbored_cast_iron_rocket_pod_rail#assembled=false,facing=west,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cbc_at:block/cast_iron_rocket_pod
+[20дек.2026 01:05:46.030] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Registered player tracker system: minimap_synced
+[20дек.2026 01:05:46.030] [Render thread/WARN] [net.neoforged.fml.DeferredWorkQueue/LOADING]: Mod 'xaerominimap' took 1.228 s to run a deferred task.
+[20дек.2026 01:05:46.055] [Render thread/INFO] [KubeJS/]: Started the local web server at http://localhost:61423
+[20дек.2026 01:05:46.059] [Render thread/INFO] [pipesnphysics/]: Flywheel tank visual attached to 8 tank block entity types
+[20дек.2026 01:05:46.060] [Render thread/INFO] [xaero.lib.XaeroLib/]: Loading XaeroLib common 2/2!
+[20дек.2026 01:05:46.060] [Render thread/INFO] [xaero.lib.XaeroLib/]: Loading XaeroLib client 2/2!
+[20дек.2026 01:05:46.107] [Render thread/INFO] [Veil/]: Loaded 0 shader redirects, 0 replacements
+[20дек.2026 01:05:46.265] [Render thread/INFO] [Veil/]: Loaded 29 shaders from: pinwheel/shaders/program
+[20дек.2026 01:05:46.358] [Worker-Main-2/INFO] [com.happysg.radar.CreateRadar/]: Registering Ponder!
+[20дек.2026 01:05:46.422] [Worker-Main-2/INFO] [PonderIndex/]: Registering Ponder Scenes took 135.3 ms
+[20дек.2026 01:05:46.429] [Worker-Main-2/INFO] [PonderIndex/]: Registering Ponder Tags took 7.578 ms
+[20дек.2026 01:05:46.780] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[20дек.2026 01:05:46.780] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[20дек.2026 01:05:46.878] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on Динамики (2- USB PnP Audio Device)
+[20дек.2026 01:05:46.878] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[20дек.2026 01:05:46.995] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 4096x2048x4 minecraft:textures/atlas/blocks.png-atlas
+[20дек.2026 01:05:47.080] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[20дек.2026 01:05:47.081] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[20дек.2026 01:05:47.082] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[20дек.2026 01:05:47.082] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[20дек.2026 01:05:47.086] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[20дек.2026 01:05:47.088] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[20дек.2026 01:05:47.088] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[20дек.2026 01:05:47.089] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[20дек.2026 01:05:47.156] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 2048x256x0 minecraft:textures/atlas/particles.png-atlas
+[20дек.2026 01:05:47.158] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/paintings.png-atlas
+[20дек.2026 01:05:47.159] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x128x0 minecraft:textures/atlas/mob_effects.png-atlas
+[20дек.2026 01:05:47.160] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 64x64x0 minecraft:textures/atlas/map_decorations.png-atlas
+[20дек.2026 01:05:47.161] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x0 minecraft:textures/atlas/gui.png-atlas
+[20дек.2026 01:05:47.203] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[20дек.2026 01:05:47.318] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader ldlib2:graph_wire could not find uniform named iTime in the specified shader program.
+[20дек.2026 01:05:47.515] [Render thread/INFO] [xaero.lib.XaeroLib/]: Successfully reloaded the XaeroLib shaders!
+[20дек.2026 01:05:49.362] [Render thread/INFO] [Veil/]: Compiled 83 vanilla shaders in 1.993 s
+[20дек.2026 01:05:51.497] [Render thread/INFO] [net.neoforged.neoforge.client.entity.animation.json.AnimationLoader/]: Loaded 0 entity animations
+[20дек.2026 01:05:51.497] [Render thread/INFO] [Veil/]: Loaded 3 framebuffers
+[20дек.2026 01:05:51.509] [Render thread/INFO] [Veil/]: Loaded 6 post pipelines
+[20дек.2026 01:05:51.513] [Render thread/INFO] [Veil/]: Loaded 4 render types
+[20дек.2026 01:05:51.513] [Render thread/INFO] [Veil/]: Enabled bloom pipeline
+[20дек.2026 01:05:51.514] [Render thread/INFO] [Veil/]: Loaded 0 quasar particles
+[20дек.2026 01:05:51.514] [Render thread/INFO] [Veil/]: Loaded 0 templates
+[20дек.2026 01:05:51.514] [Render thread/INFO] [Veil/]: Loaded 0 modules
+[20дек.2026 01:05:51.574] [Render thread/INFO] [flywheel/backend/shaders/]: Loaded 85 shader sources in 17,712 ms
+[20дек.2026 01:05:51.594] [Render thread/INFO] [com.simibubi.create.Create/]: Loaded 58 train hat configurations.
+[20дек.2026 01:05:51.625] [Render thread/INFO] [simplebedrockmodel/]: Loaded 2 particle definitions
+[20дек.2026 01:05:51.649] [Render thread/INFO] [Entity Texture Features/]: [ETF]: reloading ETF data.
+[20дек.2026 01:05:51.655] [Render thread/INFO] [Entity Texture Features/]: [ETF]: emissive suffixes loaded: [_e]
+[20дек.2026 01:05:52.944] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader ldlib2:graph_wire could not find uniform named iTime in the specified shader program.
+[20дек.2026 01:05:53.028] [Render thread/INFO] [Veil/]: Finished uploading vanilla shaders
+[20дек.2026 01:05:58.578] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[20дек.2026 01:05:58.602] [Render thread/INFO] [Entity Texture Features/]: [ETF]: emissive suffixes loaded: [_e]
+[20дек.2026 01:05:58.605] [Render thread/INFO] [Entity Texture Features/]: [ETF]: emissive suffixes loaded: [_e]
